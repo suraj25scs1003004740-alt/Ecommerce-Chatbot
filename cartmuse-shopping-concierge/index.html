@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CartMuse is a thoughtful shopping concierge demo that helps you discover products by mood, budget, and purpose.">
+<title>CartMuse — Find your kind of perfect</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="nav"><a class="logo" href="#"><span class="logo-icon">✳</span> cartmuse</a><span class="nav-note">A more thoughtful way to shop</span><span class="live"><i></i> YOUR CONCIERGE IS HERE</span></nav>
+  <header class="hero">
+    <div class="hero-copy"><p class="kicker">THE PERSONAL SHOPPING STUDIO</p><h1>Less scrolling.<br><em>More finding.</em></h1><p>Tell CartMuse what you need, what you love, and what you want to spend. We'll turn the brief into a shortlist.</p>
+      <div class="hero-tags"><span>✦ Budget-aware</span><span>✦ Occasion-led</span><span>✦ Mindful picks</span></div>
+    </div>
+    <div class="hero-art"><div class="sun"></div><div class="art-card card-back">YOUR NEXT<br>GOOD FIND</div><div class="art-card card-front"><span>✳</span><strong>Curated<br>for you.</strong><small>not just another search</small></div><div class="spark">✦</div></div>
+  </header>
+  <main class="workspace">
+    <aside class="side">
+      <p class="side-label">A LITTLE INSPIRATION</p>
+      <button class="prompt" data-prompt="I need a thoughtful gift under ₹1500 for a friend who loves art."><span>🎁</span><span><b>Gift with meaning</b><small>Find a personal present</small></span><span>↗</span></button>
+      <button class="prompt" data-prompt="Build me a work-from-home starter kit under ₹3000."><span>💻</span><span><b>Build a little bundle</b><small>Useful things that go together</small></span><span>↗</span></button>
+      <button class="prompt" data-prompt="Show me mindful everyday essentials under ₹1000."><span>🌱</span><span><b>Shop more mindfully</b><small>Explore reusable picks</small></span><span>↗</span></button>
+      <div class="side-note"><span>✳</span><p><b>CartMuse note</b><br>Good shopping starts with knowing what matters to you.</p></div>
+    </aside>
+    <section class="chat">
+      <div class="chat-top"><div class="bot-avatar">✳</div><div><b>CartMuse</b><small>Personal shopping concierge</small></div><button id="reset" title="Start a fresh conversation">↺</button></div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="msg bot"><div class="bubble">Hey! I'm CartMuse. 🌼 Think of me as your shopping brainstorm partner. Tell me who or what you're shopping for, your budget, or the vibe you're after. We'll find a shortlist that makes sense.</div><time>NOW</time></div>
+      </div>
+      <div class="quick"><button data-prompt="Help me find a gift">Gift finder</button><button data-prompt="I want to compare products">Compare picks</button><button data-prompt="Show mindful essentials">Mindful picks</button></div>
+      <form id="form"><input id="input" placeholder="Tell me what you're looking for..." autocomplete="off" aria-label="Message CartMuse"><button aria-label="Send">↑</button></form>
+      <div class="footnote">CartMuse is a student portfolio demo · All products and prices are fictional sample data</div>
+    </section>
+  </main>
+  <footer><span>cartmuse ✳</span><span>Made for curious, thoughtful shoppers.</span></footer>
+</div><script src="script.js"></script>
+</body></html>
